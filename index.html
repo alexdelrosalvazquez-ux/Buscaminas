@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101820">
+  <title>Buscaminas</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="game">
+    <header class="heading">
+      <p class="eyebrow">Un clásico de siempre</p>
+      <h1>Buscaminas</h1>
+      <p class="instructions">Encuentra todas las casillas seguras. Usa el botón derecho para marcar las minas.</p>
+    </header>
+
+    <section class="game-panel" aria-label="Partida de Buscaminas">
+      <div class="game-status">
+        <div class="counter" aria-label="Minas restantes">
+          <span aria-hidden="true">💣</span>
+          <span id="mine-count">015</span>
+        </div>
+        <button class="reset-button" id="reset-button" type="button" aria-label="Empezar una partida nueva">🙂</button>
+        <div class="counter timer" aria-label="Tiempo transcurrido">
+          <span aria-hidden="true">⏱</span>
+          <span id="timer">000</span>
+        </div>
+      </div>
+      <p class="message" id="message" aria-live="polite">¡Buena suerte!</p>
+      <div class="board-frame">
+        <div class="board" id="board" role="grid" aria-label="Tablero de 10 por 10"></div>
+      </div>
+      <p class="help">Haz clic para descubrir · Clic derecho para poner o quitar una bandera</p>
+    </section>
+    <footer>¿Listo para otra ronda? <button class="text-button" id="new-game" type="button">Nueva partida</button></footer>
+  </main>
+</body>
+</html>
