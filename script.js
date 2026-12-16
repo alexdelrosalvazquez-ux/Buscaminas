@@ -35,7 +35,7 @@ function startNewGame() {
   timerElement.textContent = "000";
   mineCountElement.textContent = String(MINE_TOTAL).padStart(3, "0");
   messageElement.textContent = "¡Buena suerte!";
-  resetButton.textContent = "🙂";
+  resetButton.textContent = "☺";
   boardElement.replaceChildren();
 
   cells.forEach((cell, index) => {
@@ -167,7 +167,7 @@ function toggleFlag(index) {
 function finishGame(won) {
   gameOver = true;
   window.clearInterval(timerInterval);
-  resetButton.textContent = won ? "😎" : "😵";
+  resetButton.textContent = won ? "★" : "☹";
   messageElement.textContent = won ? "¡Lo lograste! No queda ninguna mina por encontrar." : "¡Boom! Has encontrado una mina.";
 
   cells.forEach((cell, index) => {
